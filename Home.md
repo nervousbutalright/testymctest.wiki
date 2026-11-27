@@ -7,3 +7,6 @@ Can I post pdfs and mp4s?
 
 
 can i bulk upload files to the wiki?
+
+## will this make a table of contents
+### i'm not sure
