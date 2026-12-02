@@ -1,12 +1,12 @@
-Welcome to the testymctest wiki!
+High-level page summary
 
-Can I post pdfs and mp4s?
-
-
+## Info and Tools
+### 3D Printing
 [Test document_1.docx](https://github.com/user-attachments/files/35532994/Test.document_1.docx)
+### EF Demo
+### Mixer
+### Protocols
 
 
-can i bulk upload files to the wiki?
+## Workshops
 
-## will this make a table of contents
-### i'm not sure
